@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Topic 2 - Lists and Loops assignment", "Topic 2 - Lists and Loops assignment\Topic 2 - Lists and Loops assignment.csproj", "{10C5D978-8E89-497C-B4BD-5397BFB0DC3D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10C5D978-8E89-497C-B4BD-5397BFB0DC3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10C5D978-8E89-497C-B4BD-5397BFB0DC3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10C5D978-8E89-497C-B4BD-5397BFB0DC3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10C5D978-8E89-497C-B4BD-5397BFB0DC3D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14BC90B8-3901-4505-A969-BC06D030FC42}
+	EndGlobalSection
+EndGlobal
